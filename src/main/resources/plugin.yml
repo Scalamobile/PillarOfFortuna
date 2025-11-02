@@ -1,0 +1,43 @@
+name: PillarOfFortune
+version: 1.0.0
+main: com.scala.pillaroffurtune.PillarOfFortune
+api-version: 1.21
+author: Scala
+description: A competitive survival game where players fight on tall bedrock pillars
+website: https://github.com/scala/PillarOfFortune
+
+commands:
+  pof:
+    description: Main command for PillarOfFortune
+    usage: /pof <subcommand>
+    permission: pillaroffurtune.use
+    aliases: [pillar, pof]
+
+permissions:
+  pillaroffurtune.*:
+    description: All PillarOfFortune permissions
+    default: op
+    children:
+      pillaroffurtune.use: true
+      pillaroffurtune.admin: true
+      pillaroffurtune.setlobby: true
+      pillaroffurtune.reload: true
+      pillaroffurtune.npc: true
+  pillaroffurtune.use:
+    description: Basic plugin usage
+    default: true
+  pillaroffurtune.admin:
+    description: Administrative commands
+    default: op
+  pillaroffurtune.setlobby:
+    description: Set lobby location
+    default: op
+  pillaroffurtune.reload:
+    description: Reload plugin configuration
+    default: op
+  pillaroffurtune.npc:
+    description: Manage NPCs
+    default: op
+
+depend: [FancyNpcs]
+softdepend: [PlaceholderAPI, Vault, LuckPerms]

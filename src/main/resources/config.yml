@@ -1,0 +1,145 @@
+# PillarOfFortune Configuration File
+
+# Language Settings
+language: "en"  # Available: en (English), it (Italian)
+
+# Debug Settings
+debug:
+  enabled: false  # Enable debug logging for troubleshooting
+
+# Server Settings
+server:
+  ip: "play.yourserver.com"
+  name: "PillarOfFortune Server"
+
+# Lobby Settings
+lobby:
+  world: "world"
+  x: 0.5
+  y: 100.0
+  z: 0.5
+  yaw: 0.0
+  pitch: 0.0
+
+# Game Settings
+game:
+  # Minimum players required to start a game
+  min-players:
+    solo: 2
+    duo: 4
+    trio: 6
+    squad: 8
+  
+  # Maximum players per game
+  max-players:
+    solo: 10
+    duo: 20
+    trio: 30
+    squad: 40
+  
+  # Game duration settings
+  item-give-interval: 10 # seconds
+  winner-display-time: 10 # seconds
+  
+  # World generation settings
+  pillar:
+    height: 100
+    distance: 50
+    material: "BEDROCK"
+  
+  # Waiting area (glass cube)
+  waiting-area:
+    enabled: true
+    material: "GLASS"
+    size: 20
+
+# Chat Settings
+chat:
+  show-luckperms-prefix: true  # Show LuckPerms prefix in chat format
+
+# Scoreboard Settings
+scoreboard:
+  title: "&6&lPILLAR OF FORTUNE"
+  lines:
+    - ""
+    - "&7Mode: &f{mode}"
+    - "&7Level: &f{level}"
+    - "&7Wins: &a{wins}"
+    - "&7Losses: &c{losses}"
+    - ""
+    - "&7Rank: &f%luckperms_prefix%"
+    - "&7Ping: &f%player_ping%ms"
+    - "&7TPS: &f%server_tps%"
+    - ""
+    - "&7Server: &f{server_ip}"
+    - ""
+
+# Messages
+messages:
+  prefix: "&6[PillarOfFortune] &f"
+  lobby-set: "&aLobby location set successfully!"
+  config-reloaded: "&aConfiguration reloaded!"
+  no-permission: "&cYou don't have permission to use this command!"
+  player-only: "&cThis command can only be used by players!"
+  map-configuring: "&eMap configuration in progress, please wait..."
+  already-joining: "&cYou have already requested to join a game! Please wait..."
+  game-starting: "&aGame starting in {time} seconds!"
+  game-started: "&aGame has started! Fight to survive!"
+  winner: "&6&l{player} WINS!"
+  eliminated: "&cYou have been eliminated!"
+  player_eliminated: "&c☠ {player} &7has been eliminated!"
+  party-created: "&aParty created! You are the leader."
+  party-joined: "&aYou joined {leader}'s party!"
+  party-left: "&cYou left the party."
+  party-disbanded: "&cThe party has been disbanded."
+  npc-created: "&aNPC created for {mode} mode!"
+  npc-removed: "&cNPC removed!"
+
+# Items
+items:
+  lobby-bed:
+    material: "RED_BED"
+    name: "&cReturn to Lobby"
+    lore:
+      - "&7Click to return to the lobby"
+  
+  # Random items given during the game (strict alternation: item-block-item-block...)
+  random-items:
+    - "STONE_SWORD"      # item
+    - "COBBLESTONE"      # block
+    - "BOW"              # item
+    - "STONE"            # block
+    - "BREAD"            # item
+    - "DIRT"             # block
+    - "WOODEN_AXE"       # item
+    - "GRASS_BLOCK"      # block
+    - "ARROW"            # item
+    - "SAND"             # block
+    - "LEATHER_CHESTPLATE" # item
+    - "GRAVEL"           # block
+    - "APPLE"            # item
+    - "OAK_LOG"          # block
+    - "IRON_SWORD"       # item
+    - "BIRCH_LOG"        # block
+    - "STICK"            # item
+    - "OAK_PLANKS"       # block
+    - "GOLDEN_APPLE"     # item
+    - "GLASS"            # block
+    - "LEATHER_HELMET"   # item
+    - "OBSIDIAN"         # block
+    - "STONE_AXE"        # item
+    - "NETHERRACK"       # block
+    - "IRON_CHESTPLATE"  # item
+    - "END_STONE"        # block
+
+# Database Settings (for stats)
+database:
+  type: "SQLITE" # SQLITE or MYSQL
+  file: "pillaroffurtune.db"
+  # MySQL settings (if using MySQL)
+  mysql:
+    host: "localhost"
+    port: 3306
+    database: "pillaroffurtune"
+    username: "root"
+    password: "password"

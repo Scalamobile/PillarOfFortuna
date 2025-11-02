@@ -1,0 +1,148 @@
+# English Language File for PillarOfFortune
+
+# General Messages
+prefix: "&6[PillarOfFortune] &f"
+no-permission: "&cYou don't have permission to use this command!"
+player-only: "&cThis command can only be used by players!"
+config-reloaded: "&aConfiguration reloaded!"
+
+# Lobby Messages
+lobby-set: "&aLobby location set successfully!"
+return-to-lobby: "&cReturn to Lobby"
+return-to-lobby-lore: "&7Click to return to the lobby"
+
+# Game Messages
+map-configuring: "&eMap configuration in progress, please wait..."
+already-joining: "&cYou have already requested to join a game! Please wait..."
+world-preloading: "&ePreloading worlds for faster game access..."
+game-starting: "&aGame starting in {0} seconds!"
+game-started: "&aGame has started! Fight to survive!"
+winner: "&6&l{0} WINS!"
+eliminated: "&cYou have been eliminated!"
+player-eliminated: "&c☠ {0} &7has been eliminated! ({1} remaining)"
+pvp-disabled-lobby: "&cPvP is disabled in lobby!"
+pvp-disabled-waiting: "&cPvP is disabled during the waiting phase!"
+
+# Spectator Messages
+teleport-to-players: "&aTeleport to Players"
+teleport-to-players-lore: "&7Click to teleport to alive players"
+no-alive-players: "&cThere are no alive players to spectate!"
+teleported-to-player: "&aTeleported to &f{0}"
+player-not-online: "&cThis player is no longer online!"
+
+# Party Messages
+party-created: "&aParty created! You are the leader."
+party-joined: "&aYou joined {0}'s party!"
+party-left: "&cYou left the party."
+party-disbanded: "&cThe party has been disbanded."
+party-leader-only: "&cOnly the party leader can join games!"
+already-in-party: "&cYou are already in a party!"
+no-party: "&cYou don't have a party!"
+only-leader-disband: "&cOnly the party leader can disband the party!"
+only-leader-invite: "&cOnly the party leader can invite players!"
+player-already-in-party: "&cThat player is already in a party!"
+party-full: "&cYour party is full!"
+party-invite-sent: "&aInvited {0} to your party!"
+party-invite-received: "&aYou have been invited to {0}'s party!"
+party-invite-commands: "&aUse /pof party accept or /pof party decline"
+no-pending-invites: "&cYou don't have any pending party invites!"
+party-no-longer-exists: "&cThat party no longer exists!"
+party-now-full: "&cThat party is now full!"
+player-joined-party: "&a{0} joined the party!"
+invite-declined-sender: "&c{0} declined your party invite."
+invite-declined-receiver: "&cYou declined the party invite."
+not-in-party: "&cYou are not in a party!"
+player-left-party: "&c{0} left the party."
+only-leader-kick: "&cOnly the party leader can kick players!"
+player-not-in-party: "&cThat player is not in your party!"
+cannot-kick-yourself: "&cYou cannot kick yourself!"
+player-kicked: "&c{0} was kicked from the party."
+you-were-kicked: "&cYou were kicked from the party."
+party-members-header: "&6&lParty Members ({0}):"
+party-leader-prefix: "&6[Leader] "
+party-member-prefix: "&a"
+
+# NPC Messages
+npc-created: "&aNPC created for {0} mode!"
+npc-removed: "&cNPC removed!"
+npc-solo-name: "Solo Mode"
+npc-duo-name: "Duo Mode"
+npc-trio-name: "Trio Mode"
+npc-squad-name: "Squad Mode"
+npc-default-name: "Game Mode"
+npc-invalid-mode: "&cInvalid game mode!"
+
+# Build Mode Messages
+build-mode-enabled: "&aBuild mode enabled! You can now build in the lobby."
+build-mode-disabled: "&cBuild mode disabled! Building in lobby is now restricted."
+
+# Lobby Items
+game-mode-compass: "&aGame Modes"
+game-mode-compass-lore: "&7Click to select a game mode"
+
+# Commands Help
+command-help-header: "&6&l=== pillarOfFortune Commands ==="
+command-setlobby: "&e/pof setlobby &7- Set the lobby location"
+command-lobby: "&e/pof lobby &7- Teleport to lobby"
+command-reload: "&e/pof reload &7- Reload the plugin"
+command-party: "&e/pof party &7- Party management"
+command-join: "&e/pof join <mode> &7- Join a game"
+command-npc: "&e/pof npc <add/remove> [mode] &7- Manage NPCs"
+command-build: "&e/pof build &7- Toggle build mode"
+
+party-help-header: "&6&lParty Commands:"
+party-create: "&e/pof party create &7- Create a party"
+party-disband: "&e/pof party disband &7- Disband your party"
+party-invite: "&e/pof party invite <player> &7- Invite a player"
+party-decline: "&e/pof party decline &7- Decline party invite"
+party-leave: "&e/pof party leave &7- Leave current party"
+party-kick: "&e/pof party kick <player> &7- Kick a player"
+party-list: "&e/pof party list &7- List party members"
+
+usage-party-invite: "Usage: /pof party invite <player>"
+usage-party-kick: "Usage: /pof party kick <player>"
+usage-join: "Usage: /pof join <Solo/Duo/Trio/Squad>"
+usage-npc: "Usage: /pof npc <add/remove> <solo/duo/trio/squad>"
+
+player-not-found: "&cPlayer not found!"
+invalid-game-mode: "&cInvalid game mode! Use: Solo, Duo, Trio, or Squad"
+invalid-npc-mode: "&cInvalid mode! Use: solo, duo, trio, or squad"
+config-reload-error: "&cError reloading configuration: {0}"
+
+# Game Status Messages
+already-in-game: "&cYou are already in a game!"
+joined-game: "&aJoined {0} game! ({1}/{2})"
+need-more-players: "&7Need {0} more players"
+waiting: "&c&lWAITING"
+game-starting-title: "&e{0}"
+game-starting-subtitle: "&7Game starting..."
+winner-title: "&6&lWINNER"
+winner-subtitle: "&e{0}"
+item-received: "&aYou received: &f{0}"
+next-item-timer: "&aNext Item in: &e{0}s"
+add-bed-inventory: "Add bed to inventory to exit waiting area"
+
+# Scoreboard
+scoreboard-title: "&6&lPILLAR OF FORTUNE"
+scoreboard-mode: "&7Mode: &f{0}"
+scoreboard-level: "&7Level: &f{0}"
+scoreboard-wins: "&7Wins: &a{0}"
+scoreboard-losses: "&7Losses: &c{0}"
+scoreboard-rank: "&7Rank: &f{0}"
+scoreboard-ping: "&7Ping: &f{0}ms"
+scoreboard-tps: "&7TPS: &f{0}"
+scoreboard-server: "&7Server: &f{0}"
+
+# GUI Messages
+game-mode-compass: "&6Game Mode Selector"
+game-mode-compass-lore: "&7Click to select a game mode"
+game-mode-gui-title: "&aSelect Game Mode"
+gui-solo-name: "&eSolo"
+gui-solo-lore: "&7Play alone against other players"
+gui-duo-name: "&6Duo"
+gui-duo-lore: "&7Play with a friend"
+gui-trio-name: "&5Trio"
+gui-trio-lore: "&7Play with 2 friends"
+gui-squad-name: "&bSquad"
+gui-squad-lore: "&7Play in a squad up to 4 players"
+mode-selected: "&aYou selected &f{0} &amode!"
